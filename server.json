@@ -1,0 +1,9 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.aimosti/reference",
+  "title": "Aimosti DNA reference",
+  "description": "Sourced reference on what DNA files read, pharmacogenes, medications and conditions.",
+  "version": "1.0.0",
+  "websiteUrl": "https://www.aimosti.com/developers",
+  "remotes": [{ "type": "streamable-http", "url": "https://www.aimosti.com/mcp" }]
+}
