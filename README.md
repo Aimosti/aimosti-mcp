@@ -46,13 +46,15 @@ Seven tools, all read only. None accepts a genotype or anything that identifies 
 
 | Tool | What it returns |
 |---|---|
-| `what_a_dna_file_reads` | How much of the Aimosti reference panel a consumer DNA file type was measured to read, by group, with the measurement date. Without `file_type`, the measured file types and the accepted formats. |
-| `lookup_gene` | A short summary of a pharmacogene, the medications its page covers, sources and the page URL. |
-| `lookup_medication` | A short summary of a medication with gene-based guidance, the genes involved, sources and the page URL. Accepts a generic or brand name. |
-| `check_medications` | For up to ten medication names, which have a reference page, with the genes involved and the page URL for each. Takes names only. |
-| `lookup_condition` | A short summary of an inherited condition, its gene and inheritance mode, sources and the page URL. |
-| `search_guides` | Up to five guides whose titles match the query: title, category and URL. |
-| `get_guide` | A guide's title, category, one-paragraph verdict, dates and URL. |
+| `what_a_dna_file_reads` | How much of the Aimosti reference panel one consumer DNA file type was measured to read, by group, with the measurement date. Without `file_type`, the measured file types with their keys, and the accepted formats. These are measurements of real files, not a reading of anyone's own file. |
+| `lookup_gene` | A short summary of one pharmacogene, the medications its page covers, sources and the page URL. Takes a gene symbol such as CYP2C19, in any case. |
+| `lookup_medication` | A short summary of one medication with gene-based guidance, the genes involved, sources and the page URL. Accepts a generic or brand name. |
+| `check_medications` | For up to ten medication names, every name sent, in the same order, with `found` true or false; a found name also carries its key, the genes involved and the page URL. Accepts generic or brand names and nothing else. |
+| `lookup_condition` | A short summary of one inherited condition, its gene and inheritance mode, sources and the page URL. Accepts the condition's name, another name it goes by, or its gene symbol. |
+| `search_guides` | Up to five guides matching the words of the query in their titles and keys, those matching the most words first: key, title, category and URL. An empty list when none match. |
+| `get_guide` | One guide's title, category, one-paragraph verdict, dates and URL, by the key `search_guides` returns. |
+
+A lookup whose name or key has no reference page returns a `not_found` error that lists the valid keys.
 
 ## API
 
