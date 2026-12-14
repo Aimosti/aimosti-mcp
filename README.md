@@ -16,7 +16,9 @@ server is hosted by Aimosti Oy; its source code is not published here.
 
 ## Connect
 
-The server needs no sign-in, so choose the option for no authentication where a client asks.
+Enter the address exactly as written, with the `www.` prefix. Without the prefix it only
+redirects, and some clients stop at a redirect. The server needs no sign-in, so choose the option
+for no authentication where a client asks.
 
 **Claude.** On claude.ai, open Customize, then Connectors. Click Add, then Add custom connector.
 Enter `https://www.aimosti.com/mcp`, click Continue and set the sign-in method to No sign-in. Click
