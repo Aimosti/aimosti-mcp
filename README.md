@@ -80,6 +80,12 @@ and it must not be presented as medical advice or as a personal result.
 
 Full terms, what the server logs and the version policy: https://www.aimosti.com/developers
 
+## Citing
+
+Aimosti is listed in the SciCrunch Registry of research resources. To cite it in a paper, use
+`Aimosti, RRID:SCR_029469` (https://scicrunch.org/resolver/RRID:SCR_029469). GitHub's "Cite this
+repository" button gives the same citation from `CITATION.cff`.
+
 ## Contact
 
 info@aimosti.com

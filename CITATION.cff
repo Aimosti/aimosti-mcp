@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "To cite Aimosti in a paper, use its Research Resource Identifier: Aimosti, RRID:SCR_029469."
+title: "Aimosti DNA reference: MCP server and API"
+type: software
+authors:
+  - name: "Aimosti Oy"
+    website: "https://www.aimosti.com"
+    email: "info@aimosti.com"
+    country: FI
+identifiers:
+  - type: other
+    value: "RRID:SCR_029469"
+    description: "Research Resource Identifier, SciCrunch Registry (https://scicrunch.org/resolver/RRID:SCR_029469)"
+url: "https://www.aimosti.com/developers"
+repository: "https://github.com/Aimosti/aimosti-mcp"
+version: "1.0.0"
+keywords:
+  - pharmacogenomics
+  - personal genomics
+  - MCP
