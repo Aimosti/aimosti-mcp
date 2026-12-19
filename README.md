@@ -23,7 +23,9 @@ Enter the address exactly as written, with the `www.` prefix. Without the prefix
 redirects, and some clients stop at a redirect. The server needs no sign-in, so choose the option
 for no authentication where a client asks.
 
-**Claude.** On claude.ai, open Customize, then Connectors. Click Add, then Add custom connector.
+**Claude.** The server is listed in the Claude directory as Aimosti DNA reference:
+https://claude.ai/directory/aimosti-reference. Sign in there and add it. To add it by hand
+instead: on claude.ai, open Customize, then Connectors. Click Add, then Add custom connector.
 Enter `https://www.aimosti.com/mcp`, click Continue and set the sign-in method to No sign-in. Click
 Add. In a chat, turn the connector on from the plus button.
 
