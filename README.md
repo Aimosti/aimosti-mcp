@@ -107,6 +107,10 @@ Aimosti is listed in the SciCrunch Registry of research resources. To cite it in
 `Aimosti, RRID:SCR_029469` (https://scicrunch.org/resolver/RRID:SCR_029469). GitHub's "Cite this
 repository" button gives the same citation from `CITATION.cff`.
 
+The server and API are listed in bio.tools as Aimosti DNA reference
+(https://bio.tools/aimosti_dna_reference), next to the Aimosti report service
+(https://bio.tools/aimosti).
+
 ## Contact
 
 info@aimosti.com

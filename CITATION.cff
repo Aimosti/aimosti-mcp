@@ -11,6 +11,9 @@ identifiers:
   - type: other
     value: "RRID:SCR_029469"
     description: "Research Resource Identifier, SciCrunch Registry (https://scicrunch.org/resolver/RRID:SCR_029469)"
+  - type: url
+    value: "https://bio.tools/aimosti_dna_reference"
+    description: "bio.tools entry for the MCP server and API"
 url: "https://www.aimosti.com/developers"
 repository: "https://github.com/Aimosti/aimosti-mcp"
 version: "1.0.0"
